@@ -1,0 +1,26 @@
+name: Osama GitHub Actions Assignment
+on: [push]
+
+jobs:
+  my-assignment-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository Code
+        uses: actions/checkout@v4
+
+      # Task 1: Show current directory
+      - name: Show Current Directory
+        run: pwd
+
+      # Task 2: List files
+      - name: List Files
+        run: ls -la
+
+      # Task 3: Make directory
+      - name: Make Directory
+        run: mkdir assignment-folder
+
+      # Task 4: Echo the learning message
+      - name: Echo Learning Message
+        run: echo "I am learning Github Actions"
